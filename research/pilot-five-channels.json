@@ -1,0 +1,121 @@
+{
+  "folds": 5,
+  "groups": 48,
+  "n": 2205,
+  "second_query_changed_frac": 0.3292517006802721,
+  "results": {
+    "adaptive@1": {
+      "pooled_macro_f1": 0.7331178959585235,
+      "fold_mean_macro_f1": 0.7237818847406823,
+      "correct": 1798,
+      "total": 2205
+    },
+    "fixed@1": {
+      "pooled_macro_f1": 0.7331178959585235,
+      "fold_mean_macro_f1": 0.7237818847406823,
+      "correct": 1798,
+      "total": 2205
+    },
+    "random@1": {
+      "pooled_macro_f1": 0.46923777361159175,
+      "fold_mean_macro_f1": 0.4589963052872624,
+      "correct": 1349,
+      "total": 2205
+    },
+    "adaptive_vs_fixed@1": {
+      "wins": 0,
+      "losses": 0
+    },
+    "adaptive_vs_random@1": {
+      "wins": 517,
+      "losses": 68
+    },
+    "adaptive@2": {
+      "pooled_macro_f1": 0.7247409594013258,
+      "fold_mean_macro_f1": 0.727433489251904,
+      "correct": 1760,
+      "total": 2205
+    },
+    "fixed@2": {
+      "pooled_macro_f1": 0.7149593782808573,
+      "fold_mean_macro_f1": 0.7175624917451311,
+      "correct": 1749,
+      "total": 2205
+    },
+    "random@2": {
+      "pooled_macro_f1": 0.5675824937838668,
+      "fold_mean_macro_f1": 0.5662628726654462,
+      "correct": 1452,
+      "total": 2205
+    },
+    "adaptive_vs_fixed@2": {
+      "wins": 12,
+      "losses": 1
+    },
+    "adaptive_vs_random@2": {
+      "wins": 409,
+      "losses": 101
+    },
+    "adaptive@3": {
+      "pooled_macro_f1": 0.7746217092955417,
+      "fold_mean_macro_f1": 0.764775510471446,
+      "correct": 1872,
+      "total": 2205
+    },
+    "fixed@3": {
+      "pooled_macro_f1": 0.7738248603973911,
+      "fold_mean_macro_f1": 0.764037330307727,
+      "correct": 1871,
+      "total": 2205
+    },
+    "random@3": {
+      "pooled_macro_f1": 0.6557974328765316,
+      "fold_mean_macro_f1": 0.6561055750342342,
+      "correct": 1613,
+      "total": 2205
+    },
+    "adaptive_vs_fixed@3": {
+      "wins": 1,
+      "losses": 0
+    },
+    "adaptive_vs_random@3": {
+      "wins": 320,
+      "losses": 61
+    },
+    "adaptive@5": {
+      "pooled_macro_f1": 0.7671639074132942,
+      "fold_mean_macro_f1": 0.7632913648732813,
+      "correct": 1846,
+      "total": 2205
+    },
+    "fixed@5": {
+      "pooled_macro_f1": 0.7671639074132942,
+      "fold_mean_macro_f1": 0.7632913648732813,
+      "correct": 1846,
+      "total": 2205
+    },
+    "random@5": {
+      "pooled_macro_f1": 0.7671639074132942,
+      "fold_mean_macro_f1": 0.7632913648732813,
+      "correct": 1846,
+      "total": 2205
+    },
+    "adaptive_vs_fixed@5": {
+      "wins": 0,
+      "losses": 0
+    },
+    "adaptive_vs_random@5": {
+      "wins": 0,
+      "losses": 0
+    }
+  },
+  "sensors": [
+    "PS1",
+    "PS2",
+    "EPS1",
+    "FS1",
+    "FS2"
+  ],
+  "dataset": "UCI Condition monitoring of hydraulic systems, DOI 10.24432/C5CW21",
+  "scope": "Exploratory five-channel replay. Fixed order ranks marginal mutual information in each training fold."
+}

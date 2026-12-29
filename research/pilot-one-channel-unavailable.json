@@ -1,0 +1,31 @@
+{
+  "description": "One unavailable recorded channel at a time; each original cycle evaluated in five overlapping scenarios. Fixed sensors optimized for each unavailable channel on training folds. Exploratory, not independent samples.",
+  "metrics": [
+    {
+      "budget": 2,
+      "adaptive": {
+        "f1": 0.6802568362313614,
+        "correct": 8390,
+        "total": 11025
+      },
+      "joint_fixed": {
+        "f1": 0.7120543025671671,
+        "correct": 8604,
+        "total": 11025
+      }
+    },
+    {
+      "budget": 3,
+      "adaptive": {
+        "f1": 0.7146617051876963,
+        "correct": 8761,
+        "total": 11025
+      },
+      "joint_fixed": {
+        "f1": 0.7102619368204591,
+        "correct": 8727,
+        "total": 11025
+      }
+    }
+  ]
+}
